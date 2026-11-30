@@ -6,6 +6,7 @@ import QuestionCard from "./components/QuestionCard.jsx";
 import ChoiceOption from "./components/ChoiceOption.jsx";
 import TextAnswer from "./components/TextAnswer.jsx";
 import questions from "./data/questions.js";
+import AdminQuestionForm from "./components/AdminQuestionForm.jsx";
 
 const App = () => (
   <>
@@ -34,7 +35,9 @@ const App = () => (
         </QuestionCard>
       </Panel>
 
-      <Panel id="admin" title="Administración" />
+      <Panel id="admin" title="Administración">
+        <AdminQuestionForm />
+      </Panel>
     </main>
 
     <Footer />
