@@ -2,6 +2,8 @@
 
 Interfaz de la Encuesta de la clase hecha con React y Vite: registro, preguntas y administración. Todavía no tiene estado: los formularios se ven pero no guardan nada.
 
+![Las tres pantallas de la encuesta con la consola abierta](docs/capturas/Lab1_Pinto_Diego.png)
+
 **Autor:** Diego Pinto
 
 ## Cómo ejecutarlo
