@@ -62,5 +62,5 @@ src/
 ## Declaración de uso de IA
 
 - **Herramienta:** Claude (Anthropic).
-- **Qué le pedí:** Le pedí que me ayudara a entender el objetivo de cada uno de los laboratorios, una guía paso a paso de como se debe realziar la codificación con sus respectivas explicaciones de cada sección
-- **Qué cambié o revisé yo:** Se organizo y codificó en base a la explicación, ayuda y guía de la Inteligencia Artificial, se realizaron los respectivos commits, paso por paso, luego se probo cada uno en el navegador analizando los mensajes de la consola. Especificamente se realizó lo siguiente: los mensajes de los manejadores en la consola, el contador del encabezado con un estado inicial de prueba, el borrado de respuestas, el nombre de cada sección en DevTools → Accessibility y el estado de App en React DevTools.
+- **Qué le pedí:** Le pedí que me ayudara a entender el objetivo de cada uno de los laboratorios, una guía paso a paso de cómo se debe realizar la codificación con sus respectivas explicaciones de cada sección
+- **Qué cambié o revisé yo:** Se organizó y codificó en base a la explicación, ayuda y guía de la Inteligencia Artificial, se realizaron los respectivos commits, paso por paso, luego se probó cada uno en el navegador analizando los mensajes de la consola. Específicamente se realizó lo siguiente: los mensajes de los manejadores en la consola, el contador del encabezado con un estado inicial de prueba, el borrado de respuestas, el nombre de cada sección en DevTools → Accessibility y el estado de App en React DevTools.
