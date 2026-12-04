@@ -1,6 +1,6 @@
-const ChoiceOption = ({ questionId, option }) => {
+const ChoiceOption = ({ questionId, option, checked, onAnswer }) => {
   const handleChange = () => {
-    console.log(`Pregunta ${questionId}: ${option.value}`);
+    onAnswer(questionId, option.value);
   };
 
   return (
@@ -10,6 +10,7 @@ const ChoiceOption = ({ questionId, option }) => {
         name={`question-${questionId}`}
         type="radio"
         value={option.value}
+        checked={checked}
         onChange={handleChange}
       />
       <label htmlFor={`question-${questionId}-${option.value}`}>{option.label}</label>

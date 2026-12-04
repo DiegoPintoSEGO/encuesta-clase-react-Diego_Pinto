@@ -1,6 +1,6 @@
-const TextAnswer = ({ questionId }) => {
+const TextAnswer = ({ questionId, value, onAnswer }) => {
   const handleChange = (event) => {
-    console.log(`Pregunta ${questionId}: ${event.target.value}`);
+    onAnswer(questionId, event.target.value);
   };
 
   return (
@@ -10,6 +10,7 @@ const TextAnswer = ({ questionId }) => {
         id={`question-${questionId}-answer`}
         name={`question-${questionId}`}
         rows={4}
+        value={value}
         onChange={handleChange}
       />
     </p>
